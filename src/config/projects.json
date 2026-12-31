@@ -1,0 +1,172 @@
+{
+  "_help": [
+    "Edit this file to change the cards on the Projects page. The cards show in this order.",
+    "title: the project name. subtitle: the context line at the top of the card (course, team role). category: \"research\" or \"software\", shown as a label on the card. description: the text under the title.",
+    "icon: a Tabler icon name from src/app/components/icons.tsx (for example \"brain\"), or an image file name in public/project-icons/ (for example \"plum.svg\"), or null for no icon.",
+    "links: the links at the bottom of the card. Each link has a label and an href. Use [] for no links."
+  ],
+  "projects": [
+    {
+      "title": "Performative reasoning",
+      "subtitle": "CS224N Final Project",
+      "category": "research",
+      "icon": "brain",
+      "description": "A study of performative chain-of-thought in a LoRA-finetuned Qwen3-8B “sleeper” model, whose trigger switches between concise and extended reasoning. A single layer-22 residual-stream direction separated the two modes on held-out data. Steering along it removed 573 reasoning tokens, raised accuracy by 17.2 points, and transferred to the unmodified base model.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/chapll/post-hoc-interp"
+        },
+        {
+          "label": "Report",
+          "href": "https://drive.google.com/file/d/1kRH98L95Cnf5e8UAklWPIAGE4rzi7Ia8/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "title": "Compressed dermatology image analysis",
+      "subtitle": "CS231N Final Project",
+      "category": "research",
+      "icon": "microscope",
+      "description": "A comparison of ViT-B/16, DINOv2, and SimCLR, fine-tuned on ISIC 2019 melanoma and nevus images at three resolutions with simulated JPEG, blur, and quantization damage. Downsizing to 56 × 56 pixels cut ViT compute about 20 times, and learning-rate tuning raised ViT to 0.859 accuracy and 0.934 AUC.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/EricCui2005/CS231N"
+        },
+        {
+          "label": "Report",
+          "href": "https://drive.google.com/file/d/1dgttbOOVdejsM7S5hZa4scnXucNojkiQ/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "title": "Learning to play 2048",
+      "subtitle": "CS238 Final Project",
+      "category": "research",
+      "icon": "layout-grid",
+      "description": "A neural policy that learns 2048 by behavioral cloning from a Monte Carlo tree search player, trained on up to 55 million moves from winning games. It beat a random baseline at every tile milestone up to 1024, over 10,000 games.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/EricCui2005/2048"
+        },
+        {
+          "label": "Report",
+          "href": "https://drive.google.com/file/d/1t1XfgCOnwKzgWxExjcUPeTsHpXHwpo6l/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "title": "League of Legends match prediction",
+      "subtitle": "MATH104 Final Project",
+      "category": "research",
+      "icon": "sword",
+      "description": "A 7,203-state Markov chain that predicts how League of Legends matches end, built from about 150,000 state transitions in Challenger-level matches. Its states track gold, kill, structure, and epic-monster differences, and power iteration gives the end-game outcome distribution.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/EricCui2005/LoL-Analytics"
+        },
+        {
+          "label": "Report",
+          "href": "https://drive.google.com/file/d/1He0je3fdJ-Ywd3e3TXuJCxLuEzqKOxQ7/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "title": "Trading Toward the Compliant Perimeter",
+      "subtitle": "Independent Paper",
+      "category": "research",
+      "icon": "scale",
+      "description": "A study of where EU crypto traders went after MiCA pushed USDT off compliant exchanges. On Bitvavo, EUR-to-stablecoin volume rose 423% over the pre-election baseline, and its USDC reserves rose 930%. On Binance, USDC overtook USDT in EUR-stablecoin volume at the April 2025 EEA delisting.",
+      "links": [
+        {
+          "label": "Data appendix",
+          "href": "https://drive.google.com/file/d/1rKFPjUffFSXm5o1uqczZos3A7X_zlJrL/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "title": "TreeTrash",
+      "subtitle": "TreeHacks 2025, 2nd Prize",
+      "category": "software",
+      "icon": "pine-tree",
+      "description": "A computer vision pipeline that finds misplaced items in a trash bin and estimates their environmental impact. YOLOv8 detects the items, GPT-4o classifies them, and a Vespa.ai search over sustainability documents supports the impact report. It won 2nd prize for the most creative use of the OpenAI API.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/EricCui2005/treehacks-2025"
+        },
+        {
+          "label": "Devpost",
+          "href": "https://devpost.com/software/treetrash"
+        }
+      ]
+    },
+    {
+      "title": "Stanford Scheduler",
+      "subtitle": "Web App",
+      "category": "software",
+      "icon": "calendar",
+      "description": "A course planner that generates a four-year Stanford schedule with the Z3 solver. It uses course prerequisites, quarter availability, program requirements, and student preferences as constraints.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/EricCui2005/StanfordSchedulerBackend"
+        }
+      ]
+    },
+    {
+      "title": "Plum",
+      "subtitle": "Desktop App",
+      "category": "software",
+      "icon": "clock",
+      "description": "A local desktop time tracker that logs hours per project, week over week. All data stays in one SQLite file on the computer, with no accounts or cloud. It runs on macOS, Windows, and Linux.",
+      "links": [
+        {
+          "label": "Website",
+          "href": "https://plum-website-delta.vercel.app"
+        },
+        {
+          "label": "Download",
+          "href": "https://github.com/EricCui2005/plum-releases/releases/latest"
+        }
+      ]
+    },
+    {
+      "title": "On-chain subscriptions",
+      "subtitle": "Smart Contracts",
+      "category": "software",
+      "icon": "repeat",
+      "description": "A pull-based recurring payment service that uses USDC on Base. Creators make plans, subscribers approve USDC once, and a worker charges the subscriptions that are due. The protocol takes a configurable fee on each charge.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/EricCui2005/subscription"
+        },
+        {
+          "label": "Demo",
+          "href": "https://subscription-frontend-tan.vercel.app"
+        }
+      ]
+    },
+    {
+      "title": "Circle Reserves Visualizer",
+      "subtitle": "Data Visualization",
+      "category": "software",
+      "icon": "chart-area",
+      "description": "An interactive chart of every published USDC and EURC reserve attestation from Circle. It parses the examination PDFs from 2018 to now into a dataset, and a daily job adds new reports.",
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/EricCui2005/circle-reserves-visualizer"
+        },
+        {
+          "label": "Live site",
+          "href": "https://circle-reserves-visualizer.vercel.app"
+        }
+      ]
+    }
+  ]
+}

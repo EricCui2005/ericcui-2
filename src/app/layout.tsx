@@ -1,24 +1,30 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
+import SiteNav from "./components/SiteNav";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
+const newsreader = localFont({
+  src: "./fonts/newsreader-latin-opsz-normal.woff2",
+  weight: "200 800",
   display: "swap",
-  variable: "--font-inter",
+  variable: "--font-newsreader",
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-jetbrains-mono",
-});
+const description =
+  "Eric Cui studies why language models behave the way they do. He is a computer science student at Stanford University, class of 2027.";
 
 export const metadata: Metadata = {
-  title: "Eric Cui",
-  description:
-    "Eric Cui, CS at Stanford. Software engineer interested in applied AI, Web3, and systems.",
+  metadataBase: new URL("https://www.ericcui.me"),
+  title: { default: "Eric Cui", template: "%s, Eric Cui" },
+  description,
   icons: { icon: "/E.svg" },
+  openGraph: {
+    title: "Eric Cui",
+    description,
+    url: "/",
+    siteName: "Eric Cui",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -27,9 +33,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${inter.variable} ${jetbrainsMono.variable} font-sans`}>
-        {children}
+    <html lang="en" className={newsreader.variable}>
+      <body>
+        <SiteNav />
+        <main>{children}</main>
       </body>
     </html>
   );

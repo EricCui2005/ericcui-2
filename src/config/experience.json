@@ -1,0 +1,51 @@
+{
+  "_help": [
+    "Edit this file to change the roles on the Experience page. The roles show in this order.",
+    "title: the organization name. subtitle: the role and the dates. description: the text under them.",
+    "logo: a file name in public/logos/, or null to show the icon. icon: a Tabler icon name from src/app/components/icons.tsx."
+  ],
+  "experience": [
+    {
+      "title": "Stanford NLP Group (SAIL)",
+      "subtitle": "Student researcher, Nov 2026 - Present",
+      "description": "I am a student researcher currently interested in applications of dual form neural network analysis in interpretability.",
+      "logo": "stanford-nlp.png",
+      "icon": "brain"
+    },
+    {
+      "title": "Stanford Future of Digital Currencies Initiative",
+      "subtitle": "Student researcher, May - Oct 2026",
+      "description": "I worked on a project studying barriers to stablecoin adoption in Latin America. I helped design a household survey and coordinated/conducted interviews with experts in the space.",
+      "logo": "stanford-fdci.svg",
+      "icon": "coins"
+    },
+    {
+      "title": "Microsoft Research",
+      "subtitle": "Research intern, Jun - Sep 2026",
+      "description": "I worked on the smart badge for Project Solara, Microsoft’s platform for agent-first devices. I designed proximity-based access systems and built a hardware characterization suite for authentication accuracy.",
+      "logo": "microsoft-research.svg",
+      "icon": "id-badge-2"
+    },
+    {
+      "title": "Resilient Networks",
+      "subtitle": "Software engineer, Sep 2025 - Feb 2026 ",
+      "description": "I worked on a peer-to-peer mesh networking app for crowded live events. I explored off-chain token validation with UCANs and designed proof-of-relay schemes that reward people for carrying network traffic.",
+      "logo": "resilientio_logo.jpeg",
+      "icon": "topology-star-3"
+    },
+    {
+      "title": "Amazon Web Services",
+      "subtitle": "Software engineering intern, Jun - Sep 2025",
+      "description": "I helped bring post-quantum cryptography support to AWS CloudHSM. I enabled Rust-based support for ML-DSA, a post-quantum signature standard, across SDKs (PKCS#11, JCE, OpenSSL)",
+      "logo": "aws.svg",
+      "icon": "shield-lock"
+    },
+    {
+      "title": "Logistics Plus",
+      "subtitle": "Software engineering intern, Jun - Sep 2024",
+      "description": "I built, refactored, and tested web services in ASP.NET Core. I also wrote custom data models for integrations between client systems and warehouses.",
+      "logo": "logistics-plus.png",
+      "icon": "forklift"
+    }
+  ]
+}
